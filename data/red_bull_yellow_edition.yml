@@ -1,0 +1,32 @@
+draft: false
+discontinued: false
+brand: "Red Bull"
+product: "Yellow Edition"
+comment: "Sudachi-Lime"
+size: 250
+packaging: "Can"
+caffeine: 32
+taurine: 400
+sugar: 11
+kcal: 46
+ingredients:
+    - "Wasser"
+    - "Saccharose"
+    - "Glucose"
+    - "Säuerungsmittel (Citronensäure)"
+    - "Kohlensäure"
+    - "Taurin (400mg/100ml)"
+    - "Stabilisator (Stärkenatriumoctenylsuccinat)"
+    - "Säureregulator (Natriumcitrate)"
+    - "Koffein (32mg/100ml)"
+    - "Vitamine (Niacin, Pantothensäure, B6, B12)"
+    - "Aromen"
+    - "Farbstoffe (Riboflavine)"
+stores:
+    -
+        name: "Migros"
+        url: "https://www.migros.ch/de/product/120935800000"
+        price: 6.40
+        amount: 4
+        date: 2026-12-19
+        comment: ""

@@ -1,0 +1,31 @@
+draft: false
+discontinued: false
+brand: "Red Bull"
+product: "Sugarfree"
+comment: ""
+size: 250
+packaging: "Can"
+caffeine: 32
+taurine: 400
+sugar: 0
+kcal: 3
+ingredients:
+    - "Wasser"
+    - "Säuerungsmittel (Citronensäure)"
+    - "Kohlensäure"
+    - "Taurin (400mg/100ml)"
+    - "Säureregulatoren (Natriumcarbonate, Magnesiumcarbonate)"
+    - "Süssungsmittel (Acesulfam K, Sucralose)"
+    - "Koffein (32mg/100ml)"
+    - "Vitamine (Niacin, Pantothensäure, B6, B12)"
+    - "Aromen"
+    - "Verdickungsmittel (Xanthan)"
+    - "Farbstoffe (Zuckerkulör, Riboflavine)"
+stores:
+    -
+        name: "Migros"
+        url: "https://www.migros.ch/de/product/120266100000"
+        price: 8.95
+        amount: 6
+        date: 2026-12-19
+        comment: ""

@@ -1,0 +1,31 @@
+draft: false
+discontinued: false
+brand: "Red Bull"
+product: "The Cherry Edition"
+comment: "Kirsche-Sakura, sugarfree"
+size: 250
+packaging: "Can"
+caffeine: 32
+taurine: 400
+sugar: 0
+kcal: 3
+ingredients:
+    - "Wasser"
+    - "Säuerungsmittel (Citronensäure)"
+    - "Kohlensäure"
+    - "Taurin (400mg/100ml)"
+    - "Säureregulator (Natriumcitrate)"
+    - "Süssungsmittel (Sucralose, Acesulfam K)"
+    - "Koffein (32mg/100ml)"
+    - "Vitamine (Niacin, Pantothensäure, B6, B12)"
+    - "Aromen"
+    - "Verdickungsmittel (Xanthan)"
+    - "Farbstoffe (Anthocyane, Riboflavine)"
+stores:
+    -
+        name: "Migros"
+        url: "https://www.migros.ch/de/product/120905400000"
+        price: 1.70
+        amount: 1
+        date: 2026-12-19
+        comment: ""

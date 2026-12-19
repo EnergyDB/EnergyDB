@@ -1,0 +1,31 @@
+draft: false
+discontinued: false
+brand: "Red Bull"
+product: "Peach Edition"
+comment: "Weisser Pfirsich"
+size: 250
+packaging: "Can"
+caffeine: 32
+taurine: 400
+sugar: 11
+kcal: 45
+ingredients:
+    - "Wasser"
+    - "Saccharose"
+    - "Glucose"
+    - "Säuerungsmittel (Citronensäure)"
+    - "Kohlensäure"
+    - "Taurin (400mg/100ml)"
+    - "Säureregulator (Natriumcitrate)"
+    - "Koffein (32mg/100ml)"
+    - "Vitamine (Niacin, Pantothensäure, B6, B12)"
+    - "Aromen"
+    - "Farbstoffe (Zuckerkulör, Riboflavine)"
+stores:
+    -
+        name: "Migros"
+        url: "https://www.migros.ch/de/product/120912100000"
+        price: 6.40
+        amount: 4
+        date: 2026-12-19
+        comment: ""

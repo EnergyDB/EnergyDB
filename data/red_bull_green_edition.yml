@@ -1,0 +1,31 @@
+draft: false
+discontinued: false
+brand: "Red Bull"
+product: "Green Edition"
+comment: "Drachenfrucht"
+size: 250
+packaging: "Can"
+caffeine: 32
+taurine: 400
+sugar: 11
+kcal: 45
+ingredients:
+    - "Wasser"
+    - "Saccharose"
+    - "Glucose"
+    - "Säuerungsmittel (Citronensäure)"
+    - "Kohlensäure"
+    - "Taurin (400mg/100ml)"
+    - "Säureregulator (Natriumcitrate)"
+    - "Koffein (32mg/100ml)"
+    - "Vitamine (Niacin, Pantothensäure, B6, B12)"
+    - "Aromen"
+    - "Farbstoffe (Anthocyane, Brillantblau FCF)"
+stores:
+    -
+        name: "Migros"
+        url: "https://www.migros.ch/de/product/120238000000"
+        price: 1.70
+        amount: 1
+        date: 2026-12-19
+        comment: ""

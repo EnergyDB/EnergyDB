@@ -1,0 +1,31 @@
+draft: false
+discontinued: false
+brand: "Red Bull"
+product: "Original"
+comment: ""
+size: 250
+packaging: "Can"
+caffeine: 32
+taurine: 400
+sugar: 11
+kcal: 46
+ingredients:
+    - "Wasser"
+    - "Saccharose"
+    - "Glukose"
+    - "Säuerungsmittel (Citronensäure)"
+    - "Kohlensäure"
+    - "Taurin (400mg/100ml)"
+    - "Säureregulatoren (Natriumcarbonate, Magnesiumcarbonate)"
+    - "Koffein (32mg/100ml)"
+    - "Vitamine (Niacin, Pantothensäure, B6, B12)"
+    - "Aromen"
+    - "Farbstoffe (Zuckerkulör, Riboflavine)"
+stores:
+    -
+        name: "Migros"
+        url: "https://www.migros.ch/de/product/120266000000"
+        price: 8.90
+        amount: 6
+        date: 2026-12-19
+        comment: ""

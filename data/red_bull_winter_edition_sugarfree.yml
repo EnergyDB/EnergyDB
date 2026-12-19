@@ -1,0 +1,31 @@
+draft: false
+discontinued: false
+brand: "Red Bull"
+product: "Winter Edition Sugarfree"
+comment: "Pistazie & Waldbeeren"
+size: 250
+packaging: "Can"
+caffeine: 32
+taurine: 400
+sugar: 0
+kcal: 3
+ingredients:
+    - "Wasser"
+    - "Säuerungsmittel (Citronensäure)"
+    - "Kohlensäure"
+    - "Taurin (400mg/100ml)"
+    - "Säureregulator (Natriumcitrate)"
+    - "Koffein (32mg/100ml)"
+    - "Süssungsmittel (Sucralose, Acesulfam K)"
+    - "Vitamine (Niacin, Pantothensäure, B6, B12)"
+    - "Aromen"
+    - "Verdickungsmittel (Xanthan)"
+    - "Farbstoffe (Zuckerkulör, Riboflavine)"
+stores:
+    -
+        name: "Migros"
+        url: "https://www.migros.ch/de/product/120913200000"
+        price: 1.70
+        amount: 1
+        date: 2026-12-19
+        comment: ""
